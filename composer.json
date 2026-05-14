@@ -1,0 +1,14 @@
+{
+  "name": "mjouda/mini-library",
+  "description": "A mini library management system",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
